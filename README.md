@@ -1,5 +1,3 @@
-
-
 # Salut! Sunt Simona Nicoara 
 
 Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și algoritmică
@@ -16,9 +14,8 @@ Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvolt
 ## Proiecte Principale
 1. **[Sistem de Gestiune Studenți (C)](https://github.com/USERNAME_TAU/portofoliu-proiecte)** – Aplicație consolă cu alocare dinamică a memoriei și fișiere binare.
 2. **[Joc X și 0 (C++)](https://github.com/USERNAME_TAU/portofoliu-proiecte)** – Implementarea algoritmului Minimax.
+<!-- de adaugat Proiectul de BD -->
 
 ## Contact
 * **e-mail:** snicoara@upg-ploiesti.ro
 * **LinkedIn:** [linkedin.com/in/profilul-tau](https://linkedin.com)
-<!--
--->
