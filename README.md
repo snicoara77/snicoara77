@@ -1,6 +1,5 @@
-## Hi there 👋
-
 <!--
+
 # Salut! Sunt Simona Nicoara 
 
 Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și algoritmică
