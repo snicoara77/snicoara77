@@ -1,16 +1,25 @@
 ## Hi there 👋
 
 <!--
-**snicoara77/snicoara77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Salut! Sunt Simona Nicoara 
 
-Here are some ideas to get you started:
+Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și algoritmică
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Tehnologii și limbaje
+* **Limbaje:** C, C++, Python, SQL
+* **Tehnologii:** Git, GitHub, Code::Blocks, VS Code, Linux
+* **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
+
+## Educație
+* **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
+* **2021 – 2025:** Colegiul Național *Numele Liceului* – Profil *Nume profil*
+
+## Proiecte Principale
+1. **[Sistem de Gestiune Studenți (C)](https://github.com/USERNAME_TAU/portofoliu-proiecte)** – Aplicație consolă cu alocare dinamică a memoriei și fișiere binare.
+2. **[Joc X și 0 (C++)](https://github.com/USERNAME_TAU/portofoliu-proiecte)** – Implementarea algoritmului Minimax.
+
+## Contact
+* **e-mail:** snicoara@upg-ploiesti.ro
+* **LinkedIn:** [linkedin.com/in/profilul-tau](https://linkedin.com)
+
 -->
