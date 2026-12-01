@@ -1,4 +1,4 @@
-<!--
+
 
 # Salut! Sunt Simona Nicoara 
 
@@ -20,5 +20,5 @@ Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvolt
 ## Contact
 * **e-mail:** snicoara@upg-ploiesti.ro
 * **LinkedIn:** [linkedin.com/in/profilul-tau](https://linkedin.com)
-
+<!--
 -->
